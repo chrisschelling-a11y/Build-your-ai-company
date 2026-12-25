@@ -1,0 +1,60 @@
+# Build Your AI Company — Complete Guide
+
+## Identity
+
+Build Your AI Company is AI consulting by Chris Schelling, Virginia, USA. It builds AI follow-up systems for owner-led campgrounds, RV parks, realtors, vacation rentals and small hotels. The canonical site is https://buildyouraicompany.com/.
+
+Chris Schelling is a land developer, campground lot developer, and travel content creator based in Virginia, and the operator behind Bites & Borders and Uncharted Compass. Chris sells deeded RV lots at Indian Acres Campground. He doesn't work for the campground; he works for himself — which is exactly why he built the team.
+
+## The Offer
+
+The headline reads: "Stop Running Your Business. Let an AI Company Run It for You." Chris runs four businesses in Virginia, and a 10-role AI team runs the daily work with him — inquiries answered, follow-ups sent, content drafted, numbers reported back. One team, the whole business covered, and a simpler day: nothing sends, posts, or spends without his approval.
+
+Stated numbers: 10 AI Roles, 4 Businesses Running, 4,600 Community Members (the Indian Acres Campground community group Chris runs — his audience and test bed, not a client list), 0 Sends Without Approval.
+
+## The System
+
+The four-layer architecture: Master Brain → Business Knowledge → Roles → Tasks. Every role works from one memory — the owner's businesses, rules, and numbers.
+
+The team drafts, prepares, and queues. Anything that sends, posts, or spends waits for the owner's yes.
+
+## The 10 Roles
+
+- Atlas — The Brain: holds the memory; every other role works from it.
+- North — The Strategist: decides where time and money go next, and names the one bottleneck each week.
+- Forge — The Implementer: builds the pages, pipelines, and automations to the approval point.
+- Sentinel — The Always-On Agent: watches bookings, inboxes, and schedules around the clock.
+- Gauge — The Analyst: pulls the real numbers and reports them against targets, never estimated.
+- Proof — The Verifier: if it isn't verified, it isn't reported as done.
+- Host — Sales & Follow-Up: the post-tour text, the save-the-sale nudge, the no-show reschedule.
+- Signal — The Content Producer: drafts posts, guides, and emails in each brand's voice for one-tap approval.
+- Vault — The Finance Guardian: tracks subscriptions, renewals, and spend; flags waste before it renews.
+- Scout — The Researcher: deep-dives markets and competitors and brings back evidence.
+
+## Proof
+
+The Daily Schelling — Monday, December 21, 2026 (excerpt). The morning report led with the day's money item: a lot buyer's $3,000 deposit, due that morning, flagged with the exact action. Overnight, the system's Google Ads work had landed: one manager account over the Indian Acres account and two new brand accounts.
+
+## Working Together
+
+- Step 0 — Free Blueprint: the system documented end to end. Free when you join the list.
+- Step 1 — Strategy Call (free, 30 minutes): https://calendly.com/indian-acres-campground/build-your-ai-company-strategy-call
+- Step 2 — Blueprint Diagnostic ($500): a fixed-scope audit of the lead flow, delivered as a written plan with a working demo built on the client's own business. The fee is credited in full toward the 90-day build.
+- Step 3 — 90-Day Build & Validation ($2,500–$5,000): the system built from the diagnostic and run for 90 days against agreed numbers.
+- Step 4 — Retainer ($500/mo): running, improving, and reporting on the system. Only offered after a validation engagement.
+
+## Case Study
+
+https://buildyouraicompany.com/case-study — "One Day. Four Businesses. A 10-Role AI Team." follows Monday, December 21, 2026 hour by hour: 3:54 AM follow-up texts, 7:00 AM day plan, 8:43 AM focus note, 9:47 AM content pack, 12:00 PM digest and email triage, an afternoon lot sale, and 10:30 PM queued save-the-sale texts. By the numbers as of December 22, 2026: 24 of 26 Basecamp build-out items done; 252 active email subscribers; 4,600 community members; 0 sends, posts, or purchases without approval.
+
+## Pages
+
+- Home: https://buildyouraicompany.com/
+- Free Blueprint: https://buildyouraicompany.com/blueprint
+- Thanks page after signup: https://buildyouraicompany.com/blueprint/thanks
+- Strategy Call: https://buildyouraicompany.com/book
+- Operating case study: https://buildyouraicompany.com/case-study
+- Privacy Policy: https://buildyouraicompany.com/privacy
+- Terms of Service: https://buildyouraicompany.com/terms
+
+Sitemap: https://buildyouraicompany.com/sitemap.xml

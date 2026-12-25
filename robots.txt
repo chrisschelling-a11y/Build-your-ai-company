@@ -37,4 +37,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://build-your-ai-company-pilot.pages.dev/sitemap.xml
+Sitemap: https://buildyouraicompany.com/sitemap.xml

@@ -1,0 +1,28 @@
+/* Build Your AI Company — cookie consent (mirrors the live site's CookieBanner behavior)
+   Design system: Inter, cream #F7F4EF, ink #1A1A1A, muted #4A5568, accent #C8692A, border #EDE9E1 */
+.byac-footer-consent button{background:none;border:0;padding:0;font:inherit;color:#4A5568;text-decoration:underline;cursor:pointer}
+.byac-footer-consent button:hover{color:#C8692A}
+.byac-settings-btn{display:inline-block;background:#C8692A;color:#fff;padding:12px 22px;border:0;border-radius:10px;font-weight:800;cursor:pointer;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:1rem}
+#byac-consent-banner{position:fixed;left:0;right:0;bottom:0;z-index:9998;background:#1A1A1A;color:#F7F4EF;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;box-shadow:0 -4px 24px rgba(0,0,0,.25)}
+#byac-consent-banner .byac-banner-in{max-width:1080px;margin:0 auto;padding:18px 6vw;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+#byac-consent-banner p{margin:0;font-size:.92rem;line-height:1.55;color:rgba(247,244,239,.88);flex:1 1 340px}
+#byac-consent-banner a{color:#F7F4EF;text-decoration:underline}
+#byac-consent-banner .byac-banner-btns{display:flex;gap:10px;flex-wrap:wrap}
+.byac-btn{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:.85rem;font-weight:600;padding:10px 18px;border-radius:8px;cursor:pointer;border:1px solid transparent}
+.byac-btn-accept{background:#C8692A;color:#fff;font-weight:700}
+.byac-btn-ghost{background:transparent;color:rgba(247,244,239,.85);border-color:rgba(247,244,239,.35)}
+#byac-consent-overlay{position:fixed;inset:0;z-index:9999;background:rgba(26,26,26,.55);display:flex;align-items:center;justify-content:center;padding:20px;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+#byac-consent-panel{background:#F7F4EF;color:#1A1A1A;border-radius:16px;max-width:520px;width:100%;max-height:88vh;overflow:auto;box-shadow:0 18px 60px rgba(0,0,0,.35)}
+#byac-consent-panel .byac-panel-head{padding:22px 26px 16px}
+#byac-consent-panel h2{font-family:'Playfair Display',Georgia,serif;font-size:1.5rem;margin:0 0 6px}
+#byac-consent-panel .byac-panel-sub{color:#4A5568;font-size:.92rem;margin:0;line-height:1.55}
+.byac-cat{display:flex;gap:14px;justify-content:space-between;align-items:flex-start;padding:16px 26px;border-top:1px solid #EDE9E1}
+.byac-cat h3{margin:0 0 4px;font-size:1rem;font-family:Inter,system-ui,sans-serif}
+.byac-cat p{margin:0;color:#4A5568;font-size:.88rem;line-height:1.5}
+.byac-cat input[type="checkbox"]{width:20px;height:20px;accent-color:#C8692A;flex:none;margin-top:2px;cursor:pointer}
+.byac-cat input[type="checkbox"]:disabled{cursor:default}
+.byac-ccpa{padding:16px 26px;border-top:1px solid #EDE9E1;font-size:.9rem;color:#4A5568;line-height:1.55}
+.byac-ccpa button{background:none;border:0;padding:0;font:inherit;color:#C8692A;text-decoration:underline;cursor:pointer}
+.byac-panel-actions{display:flex;gap:10px;padding:18px 26px 24px;border-top:1px solid #EDE9E1}
+.byac-btn-save{background:#C8692A;color:#fff;font-weight:700;flex:1}
+.byac-btn-cancel{background:transparent;color:#4A5568;border-color:rgba(26,26,26,.2)}
